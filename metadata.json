@@ -1,0 +1,6 @@
+{
+  "name": "Embr",
+  "description": "Gamified practice coach for Adobe Photoshop and After Effects with three-day blocks, photo proof, streaks, and skill maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

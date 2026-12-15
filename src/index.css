@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ember-bg: #0C0C0C;
+  --color-ember-panel: #481E14;
+  --color-ember-rust: #9B3922;
+  --color-ember-coral: #F2613F;
+  --color-ember-cream: #FFF3E6;
+}
+
+@layer base {
+  html {
+    background-color: #0C0C0C;
+    color: #FFF3E6;
+    color-scheme: dark;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    text-wrap: balance;
+  }
+}
+
+@keyframes ember-flicker {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+    filter: drop-shadow(0 0 8px rgba(242, 97, 63, 0.55));
+  }
+  35% {
+    transform: scale(1.06, 0.97) translateY(-1px);
+    filter: drop-shadow(0 0 12px rgba(242, 97, 63, 0.8));
+  }
+  70% {
+    transform: scale(0.97, 1.04) translateY(0.5px);
+    filter: drop-shadow(0 0 6px rgba(242, 97, 63, 0.45));
+  }
+}
+
+@keyframes ember-burst-particle {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx, 0px), var(--ty, -120px)) scale(0.15);
+  }
+}
+
+@keyframes ember-glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 18px rgba(242, 97, 63, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(242, 97, 63, 0.42);
+  }
+}
+
+.animate-ember-flicker {
+  animation: ember-flicker 2.6s ease-in-out infinite;
+}
+
+.animate-ember-particle {
+  animation: ember-burst-particle 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-ember-glow {
+  animation: ember-glow-pulse 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ember-flicker,
+  .animate-ember-particle,
+  .animate-ember-glow {
+    animation: none !important;
+  }
+}
