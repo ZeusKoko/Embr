@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="128" viewBox="0 0 960 128" fill="none">
+  <rect width="960" height="128" rx="16" fill="#0C0C0C" stroke="#9B3922" stroke-opacity="0.5" stroke-width="1"/>
+
+  <!-- Swatch 1: Background #0C0C0C -->
+  <rect x="20" y="18" width="172" height="92" rx="12" fill="#0C0C0C" stroke="#9B3922" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="34" y="54" fill="#FFF3E6" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="700">Obsidian Canvas</text>
+  <text x="34" y="76" fill="#FFF3E6" fill-opacity="0.72" font-family="'JetBrains Mono', monospace" font-size="12">#0C0C0C</text>
+  <text x="34" y="96" fill="#FFF3E6" fill-opacity="0.55" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11">App Background</text>
+
+  <!-- Swatch 2: Panel #481E14 -->
+  <rect x="206" y="18" width="172" height="92" rx="12" fill="#481E14" stroke="#9B3922" stroke-width="1.5"/>
+  <text x="220" y="54" fill="#FFF3E6" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="700">Roasted Umber</text>
+  <text x="220" y="76" fill="#FF9378" font-family="'JetBrains Mono', monospace" font-size="12">#481E14</text>
+  <text x="220" y="96" fill="#FFF3E6" fill-opacity="0.7" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11">Cards &amp; Panels</text>
+
+  <!-- Swatch 3: Rust #9B3922 -->
+  <rect x="392" y="18" width="172" height="92" rx="12" fill="#9B3922"/>
+  <text x="406" y="54" fill="#FFF3E6" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="700">Burnt Rust</text>
+  <text x="406" y="76" fill="#FFF3E6" fill-opacity="0.88" font-family="'JetBrains Mono', monospace" font-size="12">#9B3922</text>
+  <text x="406" y="96" fill="#FFF3E6" fill-opacity="0.78" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11">Borders &amp; Dividers</text>
+
+  <!-- Swatch 4: Coral #F2613F -->
+  <rect x="578" y="18" width="172" height="92" rx="12" fill="#F2613F"/>
+  <text x="592" y="54" fill="#0C0C0C" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="800">Ember Coral</text>
+  <text x="592" y="76" fill="#0C0C0C" fill-opacity="0.85" font-family="'JetBrains Mono', monospace" font-size="12">#F2613F</text>
+  <text x="592" y="96" fill="#0C0C0C" fill-opacity="0.75" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11">Primary CTA &amp; Flame</text>
+
+  <!-- Swatch 5: Cream #FFF3E6 -->
+  <rect x="764" y="18" width="176" height="92" rx="12" fill="#FFF3E6"/>
+  <text x="778" y="54" fill="#0C0C0C" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="800">Warm Cream</text>
+  <text x="778" y="76" fill="#481E14" font-family="'JetBrains Mono', monospace" font-size="12">#FFF3E6</text>
+  <text x="778" y="96" fill="#481E14" fill-opacity="0.8" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11">Readable Copy</text>
+</svg>
